@@ -14,7 +14,7 @@
   <a href="https://x.com/Cr8Br0ze_MZC/status/2132817242303942700"><img src="https://img.shields.io/badge/X-Thread-111111?style=flat" alt="X thread"></a>
   <a href="https://www.linkedin.com/feed/update/urn:li:activity:7539128834001059840/"><img src="https://img.shields.io/badge/LinkedIn-Post-0A66C2?style=flat" alt="LinkedIn post"></a>
   <a href="https://xhslink.com/o/7dsVEP0aFwV"><img src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E7%AC%94%E8%AE%B0-FF2442?style=flat" alt="小红书笔记"></a>
-  <a href="https://daily.leanrobo.com/?ref=badge"><img src="https://daily.leanrobo.com/badge.svg" alt="Featured in RoboDaily"></a>
+  <a href="https://daily.leanrobo.com/2026-12-15/#p5"><img src="https://daily.leanrobo.com/badge.svg" alt="Featured in RoboDaily"></a>
 </p>
 
 ## ⚙️ Installation
