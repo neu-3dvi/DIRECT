@@ -10,6 +10,11 @@
   <a href="https://github.com/neu-3dvi/DIRECT"><img src="https://img.shields.io/badge/GitHub-Code-black?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub code"></a>
   <a href="https://huggingface.co/cr8br0ze/DIRECT"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=neu-3dvi.direct&amp;left_color=gray&amp;right_color=blue" alt="Visitors">
+  <br>
+  <a href="https://x.com/Cr8Br0ze_MZC/status/2132817242303942700"><img src="https://img.shields.io/badge/X-Thread-111111?style=flat" alt="X thread"></a>
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7539128834001059840/"><img src="https://img.shields.io/badge/LinkedIn-Post-0A66C2?style=flat" alt="LinkedIn post"></a>
+  <a href="https://xhslink.com/o/7dsVEP0aFwV"><img src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E7%AC%94%E8%AE%B0-FF2442?style=flat" alt="小红书笔记"></a>
+  <a href="https://daily.leanrobo.com/?ref=badge"><img src="https://daily.leanrobo.com/badge.svg" alt="Featured in RoboDaily"></a>
 </p>
 
 ## ⚙️ Installation
